@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "MVP inicial directorio hiperlocal Pereira"
+git branch -M main
+git remote add origin https://github.com/TU-USUARIO/tecnicosya-pereira.git
+git push -u origin main
